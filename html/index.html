@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baldoino Doces | O sabor dos melhores momentos</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Pré-loader animado (~5s) -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+        <div class="preloader-palco">
+            <!-- Silhuetas animadas: panela, leite condensado, pó, colher, massa, enrolar, forminha e mordida -->
+            <div class="silhueta silhueta-panela"></div>
+            <div class="silhueta silhueta-leite"></div>
+            <div class="silhueta silhueta-po"></div>
+            <div class="silhueta silhueta-colher"></div>
+            <div class="silhueta silhueta-doce"></div>
+        </div>
+    </div>
+
+    <!-- Pop-up Newsletter (após pré-loader) -->
+    <div id="popup-newsletter" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="titulo-newsletter" hidden>
+        <div class="modal-card">
+            <button type="button" class="modal-fechar" id="fechar-newsletter" aria-label="Fechar janela">&times;</button>
+            <h2 id="titulo-newsletter">Receba 5% de desconto na 1° compra</h2>
+            <form id="form-newsletter">
+                <label for="news-nome">Nome</label>
+                <input type="text" id="news-nome" name="nome" required>
+
+                <label for="news-email">E-mail</label>
+                <input type="email" id="news-email" name="email" required>
+
+                <label for="news-nascimento">Data de nascimento</label>
+                <input type="date" id="news-nascimento" name="nascimento" required>
+
+                <button type="submit" class="btn-primario">Receber meu cupom</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Pop-up de saída (exit intent) -->
+    <div id="popup-saida" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="titulo-saida" hidden>
+        <div class="modal-card">
+            <button type="button" class="modal-fechar" id="fechar-saida" aria-label="Fechar aviso">&times;</button>
+            <h2 id="titulo-saida">Não vá embora ainda!</h2>
+            <p>Seu momento doce está te esperando.</p>
+            <a href="2produtos.html" class="btn-primario">Ver doces</a>
+        </div>
+    </div>
+
+    <!-- Barra superior -->
+    <div class="topbar">Feito com amor | Encomendas disponíveis</div>
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+        <a href="index.html" class="logo-container" aria-label="Página inicial Baldoino Doces">
+            <img src="" alt="Logotipo Baldoino Doces">
+            <img src="" alt="Símbolo Baldoino Doces">
+        </a>
+
+        <button
+            type="button"
+            id="btn-menu-mobile"
+            class="btn-menu-mobile"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="site-nav-principal"
+        >
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+        </button>
+
+        <nav id="site-nav-principal" class="site-nav" aria-label="Navegação principal">
+            <ul class="menu-lista">
+                <li class="menu-item"><a href="index.html">Início</a></li>
+                <li class="menu-item"><a href="2produtos.html">Produtos</a></li>
+                <li class="menu-item"><a href="3sobre.html">Sobre</a></li>
+                <li class="menu-item"><a href="4localizacao.html">Localização</a></li>
+                <li class="menu-item"><a href="5faq.html">FAQ</a></li>
+                <li class="menu-item"><a href="6contatos.html">Contatos</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-acoes">
+            <a href="2produtos.html#carrinho-resumo" id="btn-carrinho" class="icone-acao" aria-label="Abrir carrinho">
+                <img src="" alt="Carrinho">
+                <span id="contador-carrinho" class="contador-carrinho">0</span>
+            </a>
+            <a href="7adm.html" id="btn-login" class="icone-acao" aria-label="Acesso administrativo">
+                <img src="" alt="Login">
+            </a>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <!-- Banner editável sazonal (1ª dobra) -->
+        <section id="banner-sazonal" class="banner-sazonal faixa-dinamica" data-campanha="padrao" data-ativo="true">
+            <div class="banner-texto">
+                <h1 id="banner-titulo">O sabor dos melhores momentos</h1>
+                <p id="banner-subtitulo" class="banner-subtitulo">Doces artesanais feitos com afeto para transformar o seu dia.</p>
+                <a href="2produtos.html" class="btn-primario">Fazer encomenda</a>
+            </div>
+            <figure class="banner-midia">
+                <img id="banner-imagem" src="" alt="Doce artesanal em destaque">
+            </figure>
+        </section>
+
+        <!-- Chamada poética -->
+        <section id="chamada-memoria" class="secao-memoria faixa-dinamica">
+            <figure class="memoria-foto-lateral">
+                <img src="" alt="">
+            </figure>
+            <div class="memoria-conteudo">
+                <h2>Tem coisas que a gente prova. E tem coisas que a gente guarda na memória</h2>
+                <figure class="memoria-selo">
+                    <img src="" alt="Símbolo Baldoino Doces">
+                </figure>
+            </div>
+        </section>
+
+        <!-- Cardápio / Destaques -->
+        <section id="cardapio" class="secao-cardapio faixa-dinamica">
+            <h2>Escolha seu próximo momento feliz</h2>
+            <a href="2produtos.html" id="btn-cardapio" class="btn-secundario">Ver cardápio</a>
+            <div class="cards-doces">
+                <article class="card-doce"><img src="" alt=""></article>
+                <article class="card-doce"><img src="" alt=""></article>
+                <article class="card-doce"><img src="" alt=""></article>
+                <article class="card-doce"><img src="" alt=""></article>
+            </div>
+        </section>
+
+        <!-- Nossa Doce História -->
+        <section id="historia" class="secao-historia faixa-dinamica">
+            <h2>Nossa Doce História</h2>
+            <p class="secao-subtitulo">Cada etapa construída com carinho e dedicação</p>
+
+            <div class="scroll-historia">
+                <!-- Estrada curva com linha central tracejada revelada no scroll -->
+                <svg class="trilho-svg" viewBox="0 0 1200 1800" fill="none" aria-hidden="true">
+                    <defs>
+                        <!-- Máscara que revela o tracejado progressivamente sem deformar os traços -->
+                        <mask id="mascara-estrada">
+                            <path
+                                id="caminho-mascara"
+                                d="M 200 120 C 850 180, 950 480, 380 620 C -50 730, 150 1050, 760 1120 C 1100 1160, 980 1500, 520 1650"
+                                stroke="#FFFFFF"
+                                stroke-width="56"
+                                stroke-linecap="round"
+                            />
+                        </mask>
+                    </defs>
+
+                    <!-- Guia bem clarinha da estrada inteira ao fundo -->
+                    <path
+                        d="M 200 120 C 850 180, 950 480, 380 620 C -50 730, 150 1050, 760 1120 C 1100 1160, 980 1500, 520 1650"
+                        stroke="#909B7E"
+                        stroke-opacity="0.22"
+                        stroke-width="34"
+                        stroke-linecap="round"
+                    />
+
+                    <!-- Estrada revelada conforme o scroll -->
+                    <g mask="url(#mascara-estrada)">
+                        <!-- Faixa da pista -->
+                        <path
+                            d="M 200 120 C 850 180, 950 480, 380 620 C -50 730, 150 1050, 760 1120 C 1100 1160, 980 1500, 520 1650"
+                            stroke="#3F492E"
+                            stroke-width="34"
+                            stroke-linecap="round"
+                        />
+                        <!-- Tracejado central tipo estrada -->
+                        <path
+                            id="caminho-historia"
+                            d="M 200 120 C 850 180, 950 480, 380 620 C -50 730, 150 1050, 760 1120 C 1100 1160, 980 1500, 520 1650"
+                            stroke="#F4F1EB"
+                            stroke-width="4"
+                            stroke-linecap="round"
+                            stroke-dasharray="18 16"
+                        />
+                    </g>
+
+                    <!-- Motinha dentro do mesmo SVG: o ponto (61, 79) é a base inferior dos pneus -->
+                    <g id="motinha-svg" transform="translate(200, 120)">
+                        <!-- Grupo de direção/inclinação ancorado na base dos pneus -->
+                        <g id="motinha-corpo-angulo">
+                            <!-- Espelhamento horizontal quando anda para a esquerda -->
+                            <g id="motinha-espelho" transform="translate(-61, -79)">
+                                <!-- Bauzinho de entrega Baldoino -->
+                                <rect x="12" y="16" width="32" height="26" rx="6" fill="#C19746" stroke="#3F492E" stroke-width="3" />
+                                <path d="M 12 25 H 44" stroke="#3F492E" stroke-width="2.5" />
+                                <circle cx="28" cy="33" r="3" fill="#F4F1EB" />
+
+                                <!-- Corpo / carenagem da scooter -->
+                                <path
+                                    d="M 24 46 H 72 L 82 26 H 92 L 98 54 H 20 Z"
+                                    fill="#909B7E"
+                                    stroke="#3F492E"
+                                    stroke-width="3"
+                                    stroke-linejoin="round"
+                                />
+                                <!-- Banco -->
+                                <path d="M 42 42 H 68 L 65 47 H 42 Z" fill="#563F2D" />
+                                <!-- Guidão e farol -->
+                                <path d="M 82 24 L 93 20" stroke="#3F492E" stroke-width="3.5" stroke-linecap="round" />
+                                <circle cx="97" cy="31" r="4.5" fill="#C19746" stroke="#3F492E" stroke-width="2" />
+
+                                <!-- Roda Traseira (centro em x=32, y=64; base em y=79) -->
+                                <g id="roda-traseira" class="roda-moto">
+                                    <circle cx="32" cy="64" r="15" fill="#F4F1EB" stroke="#3F492E" stroke-width="4.5" />
+                                    <circle cx="32" cy="64" r="4" fill="#C19746" />
+                                    <line x1="32" y1="51" x2="32" y2="77" stroke="#563F2D" stroke-width="2.2" />
+                                    <line x1="19" y1="64" x2="45" y2="64" stroke="#563F2D" stroke-width="2.2" />
+                                </g>
+
+                                <!-- Roda Dianteira (centro em x=90, y=64; base em y=79) -->
+                                <g id="roda-dianteira" class="roda-moto">
+                                    <circle cx="90" cy="64" r="15" fill="#F4F1EB" stroke="#3F492E" stroke-width="4.5" />
+                                    <circle cx="90" cy="64" r="4" fill="#C19746" />
+                                    <line x1="90" y1="51" x2="90" y2="77" stroke="#563F2D" stroke-width="2.2" />
+                                    <line x1="77" y1="64" x2="103" y2="64" stroke="#563F2D" stroke-width="2.2" />
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </svg>
+
+                <!-- Cards de imagens espalhados -->
+                <div class="cards-historia">
+                    <article class="card-etapa etapa-1">
+                        <img src="" alt="">
+                        <span>Etapa 01</span>
+                    </article>
+                    <article class="card-etapa etapa-2">
+                        <img src="" alt="">
+                        <span>Etapa 02</span>
+                    </article>
+                    <article class="card-etapa etapa-3">
+                        <img src="" alt="">
+                        <span>Etapa 03</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Novidades -->
+        <section id="novidades" class="secao-novidades faixa-dinamica">
+            <div class="novidade-destaque-layout">
+                <div class="novidade-moldura-wrapper">
+                    <div class="novidade-moldura" aria-hidden="true"></div>
+                    <figure class="novidade-foto">
+                        <img src="" alt="">
+                    </figure>
+                </div>
+
+                <div class="novidade-info">
+                    <h3>Título novidade</h3>
+                    <h4>Nome doce</h4>
+                    <p>Sobre o doce</p>
+                    <p class="novidade-preco">R$12,00</p>
+                    <button type="button" id="btn-novidade" class="btn-primario">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doce que vai além de sabor + Missão, Visão e Valores -->
+        <section id="alem-do-sabor" class="secao-alem-sabor faixa-dinamica">
+            <div class="mascotes-canto">
+                <h4>Doce que vai além de sabor</h4>
+                <div class="mascote-cupcake" aria-label="Símbolo interativo da Baldoino">
+                    <img src="#" alt="Mascote Baldoino Doces" class="mascote-imagem">
+
+                    <!-- Olhinhos posicionados por cima da imagem -->
+                    <span class="olho olho-esquerdo"><span class="pupila"></span></span>
+                    <span class="olho olho-direito"><span class="pupila"></span></span>
+                </div>
+            </div>
+
+            <div class="ideais-marca">
+                <article class="card-ideal">
+                    <h3>Missão</h3>
+                    <p>...</p>
+                </article>
+                <article class="card-ideal">
+                    <h3>Visão</h3>
+                    <p>...</p>
+                </article>
+                <article class="card-ideal">
+                    <h3>Valores</h3>
+                    <p>...</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Qualidade dos produtos / Carrossel contínuo -->
+        <section id="qualidade" class="secao-qualidade faixa-dinamica">
+            <h3>Qualidade dos produtos e marcas</h3>
+            <div class="carrossel-qualidade">
+                <div class="container-carrossel">
+                    <img src="" alt="">
+                    <img src="" alt="">
+                    <img src="" alt="">
+                    <img src="" alt="">
+                    <img src="" alt="">
+                    <img src="" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- Avaliações -->
+        <section id="avaliacoes" class="secao-avaliacoes faixa-dinamica">
+            <h3>Não é só sobremesa. É memória que fica</h3>
+            <div class="cards-avaliacoes">
+                <article class="card-avaliacao"></article>
+                <article class="card-avaliacao"></article>
+                <article class="card-avaliacao"></article>
+                <article class="card-avaliacao"></article>
+            </div>
+        </section>
+
+        <!-- Redes sociais e contato -->
+        <section id="redes" class="secao-redes faixa-dinamica">
+            <figure class="redes-ilustracao">
+                <img src="" alt="">
+            </figure>
+            <div class="card-redes">
+                <h4>Redes sociais e contato</h4>
+                <a href="#" class="card-contato">@baldoinodoces (Instagram)</a>
+                <a href="#" class="card-contato">@baldoinodoces (TikTok)</a>
+                <a href="contato.html" class="card-contato">Entre em contato conosco</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Resumo do Pedido / Carrinho -->
+    <div id="modal-carrinho" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="titulo-carrinho" hidden>
+        <div class="modal-card carrinho-modal-card">
+            <button type="button" class="modal-fechar" id="fechar-carrinho" aria-label="Fechar carrinho">&times;</button>
+            <h2 id="titulo-carrinho">Seu Pedido</h2>
+
+            <div id="lista-itens-carrinho" class="lista-itens-carrinho"></div>
+
+            <div class="campo-form carrinho-obs">
+                <label for="obs-carrinho">Observações do pedido</label>
+                <textarea
+                    id="obs-carrinho"
+                    rows="2"
+                    placeholder="Ex: sem açúcar extra, entrega no período da tarde..."
+                ></textarea>
+            </div>
+
+            <div class="rodape-carrinho">
+                <p class="total-carrinho">Total: <strong id="total-carrinho">R$ 0,00</strong></p>
+                <button type="button" id="btn-enviar-whatsapp-carrinho" class="btn-primario">
+                    Enviar pedido pelo WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="footer-logo">
+            <img src="" alt="Logotipo Baldoino Doces">
+            <p>Baldoino Doces | Desde 2023</p>
+        </div>
+
+        <div class="footer-conteudo">
+            <div class="footer-colunas">
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="2produtos.html">Produtos</a></li>
+                    <li><a href="3sobre.html">Sobre</a></li>
+                    <li><a href="4localizacao.html">Localização</a></li>
+                    <li><a href="5faq.html">FAQ</a></li>
+                    <li><a href="6contato.html">Contatos</a></li>
+                </ul>
+
+                <div class="footer-sociais">
+                    <button type="button" id="btn-wpp" aria-label="WhatsApp"><img src="" alt=""></button>
+                    <button type="button" id="btn-insta" aria-label="Instagram"><img src="" alt=""></button>
+                    <button type="button" id="btn-ttk" aria-label="TikTok"><img src="" alt=""></button>
+                </div>
+
+                <figure class="footer-slogan">
+                    <img src="" alt="O sabor dos melhores momentos">
+                </figure>
+            </div>
+
+            <div class="footer-legal">
+                <a href="#">Política de privacidade</a>
+                <a href="#">Preferência de cookies</a>
+                <p>&copy; 2026, Desenvolvido por GIJ</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

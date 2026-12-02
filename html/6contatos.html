@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos | Baldoino Doces</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="pagina-contatos">
+    <!-- Barra superior -->
+    <div class="topbar">Feito com amor | Encomendas disponíveis</div>
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+        <a href="index.html" class="logo-container" aria-label="Página inicial Baldoino Doces">
+            <img src="" alt="Logotipo Baldoino Doces">
+            <img src="" alt="Símbolo Baldoino Doces">
+        </a>
+
+        <button
+            type="button"
+            id="btn-menu-mobile"
+            class="btn-menu-mobile"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="site-nav-principal"
+        >
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+        </button>
+
+        <nav id="site-nav-principal" class="site-nav" aria-label="Navegação principal">
+            <ul class="menu-lista">
+                <li class="menu-item"><a href="index.html">Início</a></li>
+                <li class="menu-item"><a href="2produtos.html">Produtos</a></li>
+                <li class="menu-item"><a href="3sobre.html">Sobre</a></li>
+                <li class="menu-item"><a href="4localizacao.html">Localização</a></li>
+                <li class="menu-item"><a href="5faq.html">FAQ</a></li>
+                <li class="menu-item"><a href="6contatos.html">Contatos</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-acoes">
+            <a href="2produtos.html#carrinho-resumo" id="btn-carrinho" class="icone-acao" aria-label="Abrir carrinho">
+                <img src="" alt="Carrinho">
+                <span id="contador-carrinho" class="contador-carrinho">0</span>
+            </a>
+            <a href="7adm.html" id="btn-login" class="icone-acao" aria-label="Acesso administrativo">
+                <img src="" alt="Login">
+            </a>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <!-- Banner inicial -->
+        <section id="banner-contatos" class="banner-contatos faixa-dinamica">
+            <div class="banner-contatos-texto">
+                <h1>Fale com a Baldoino</h1>
+                <p class="banner-subtitulo">
+                    Tire dúvidas, peça orçamentos ou agende sua encomenda com todo carinho.
+                </p>
+                <a href="4localizacao.html#endereco" class="btn-primario">Ver Mapa</a>
+            </div>
+            <figure class="banner-contatos-midia">
+                <img src="" alt="Atendimento e doces artesanais Baldoino">
+            </figure>
+        </section>
+
+        <!-- Canais de contato e formulário -->
+        <section id="contato" class="secao-contato faixa-dinamica">
+            <div class="contato-grid">
+                <!-- Fale conosco -->
+                <div class="fale-conosco">
+                    <div class="canal-contato">
+                        <figure class="icone-contato">
+                            <img src="" alt="Ícone de telefone">
+                        </figure>
+                        <div class="texto-contato">
+                            <h4>Telefone</h4>
+                            <a href="tel:+5511999999999">(11) 9999-9999</a>
+                        </div>
+                    </div>
+
+                    <div class="canal-contato">
+                        <figure class="icone-contato">
+                            <img src="" alt="Ícone de WhatsApp">
+                        </figure>
+                        <div class="texto-contato">
+                            <h4>WhatsApp</h4>
+                            <a
+                                href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20Baldoino%20Doces!%20Gostaria%20de%20falar%20com%20voc%C3%AAs."
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Enviar mensagem
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="canal-contato">
+                        <figure class="icone-contato">
+                            <img src="" alt="Ícone de e-mail">
+                        </figure>
+                        <div class="texto-contato">
+                            <h4>E-Mail</h4>
+                            <a href="mailto:baldoinodoces@gmail.com">baldoinodoces@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="faq-redes">
+                        <h4>Redes sociais</h4>
+                        <div class="lista-redes-contato">
+                            <a
+                                href="https://instagram.com/baldoinodoces"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="item-rede-contato"
+                            >
+                                <figure class="icone-rede-pequeno">
+                                    <img src="" alt="Instagram">
+                                </figure>
+                                <span>@baldoinodoces</span>
+                            </a>
+
+                            <a
+                                href="https://tiktok.com/@baldoinodoces"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="item-rede-contato"
+                            >
+                                <figure class="icone-rede-pequeno">
+                                    <img src="" alt="TikTok">
+                                </figure>
+                                <span>@baldoinodoces</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de contato -->
+                <div class="formulario-contato-box">
+                    <h2>Envie uma mensagem</h2>
+                    <form method="post" id="contato-form" class="contato-form">
+                        <div class="campo-form">
+                            <label for="nome">Nome</label>
+                            <input
+                                type="text"
+                                id="nome"
+                                name="nome"
+                                placeholder="Digite seu nome completo"
+                                required
+                            >
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="telefone-contato">Telefone para contato</label>
+                            <input
+                                type="tel"
+                                id="telefone-contato"
+                                name="telefone"
+                                placeholder="(11) 99999-9999"
+                                required
+                            >
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="faq-preferencia">Como você prefere que entremos em contato com você?</label>
+                            <select id="faq-preferencia" name="preferencia">
+                                <option value="telefone">Telefone</option>
+                                <option value="whatsapp">WhatsApp</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto">
+                                <option value="encomenda">Encomenda</option>
+                                <option value="orcamento">Orçamento</option>
+                                <option value="duvida">Dúvida</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="outros">Outros Assuntos</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="faq-mensagem">Mensagem</label>
+                            <textarea
+                                id="faq-mensagem"
+                                name="mensagem"
+                                rows="4"
+                                placeholder="Digite a sua mensagem..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primario">Enviar mensagem</button>
+                        <p id="status-contato" class="status-contato" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Funcionamento -->
+        <section id="funcionamento" class="secao-funcionamento faixa-dinamica">
+            <h2>Como funcionamos</h2>
+
+            <div class="texto-funcionamento">
+                <article class="card-funcionamento prazo">
+                    <figure class="icone-funcionamento">
+                        <img src="" alt="Ícone de prazos e encomendas">
+                    </figure>
+                    <p>
+                        Nossos doces são preparados com atenção e cuidado artesanal. Consulte prazos e disponibilidade da agenda para encomendas e datas especiais.
+                    </p>
+                </article>
+
+                <article class="card-funcionamento respostas">
+                    <figure class="icone-funcionamento">
+                        <img src="" alt="Ícone de atendimento e respostas">
+                    </figure>
+                    <p>
+                        Respondemos às mensagens pelo canal de sua preferência no menor tempo possível para alinhar detalhes, valores e formas de entrega ou retirada.
+                    </p>
+                </article>
+            </div>
+
+            <div class="funcionamento-botoes">
+                <a href="4localizacao.html" class="btn-primario">Ver Localização</a>
+                <a href="5faq.html" class="btn-secundario">Dúvidas Frequentes (FAQ)</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Resumo do Pedido / Carrinho -->
+    <div id="modal-carrinho" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="titulo-carrinho" hidden>
+        <div class="modal-card carrinho-modal-card">
+            <button type="button" class="modal-fechar" id="fechar-carrinho" aria-label="Fechar carrinho">&times;</button>
+            <h2 id="titulo-carrinho">Seu Pedido</h2>
+
+            <div id="lista-itens-carrinho" class="lista-itens-carrinho"></div>
+
+            <div class="campo-form carrinho-obs">
+                <label for="obs-carrinho">Observações do pedido</label>
+                <textarea
+                    id="obs-carrinho"
+                    rows="2"
+                    placeholder="Ex: sem açúcar extra, entrega no período da tarde..."
+                ></textarea>
+            </div>
+
+            <div class="rodape-carrinho">
+                <p class="total-carrinho">Total: <strong id="total-carrinho">R$ 0,00</strong></p>
+                <button type="button" id="btn-enviar-whatsapp-carrinho" class="btn-primario">
+                    Enviar pedido pelo WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="footer-logo">
+            <figure>
+                <img src="" alt="Logotipo Baldoino Doces">
+                <img src="" alt="Símbolo Baldoino Doces">
+            </figure>
+            <p>Baldoino Doces | Desde 2023</p>
+        </div>
+
+        <div class="footer-conteudo">
+            <div class="footer-colunas">
+                <nav class="navegacao" aria-label="Links do rodapé">
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="2produtos.html">Produtos</a></li>
+                        <li><a href="3sobre.html">Sobre</a></li>
+                        <li><a href="4localizacao.html">Localização</a></li>
+                        <li><a href="5faq.html">FAQ</a></li>
+                        <li><a href="6contatos.html">Contatos</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-sociais">
+                    <button type="button" id="btn-wpp" aria-label="WhatsApp">
+                        <img src="" alt="WhatsApp">
+                    </button>
+                    <button type="button" id="btn-insta" aria-label="Instagram">
+                        <img src="" alt="Instagram">
+                    </button>
+                    <button type="button" id="btn-ttk" aria-label="TikTok">
+                        <img src="" alt="TikTok">
+                    </button>
+                </div>
+
+                <figure class="footer-slogan">
+                    <img src="" alt="O sabor dos melhores momentos">
+                </figure>
+            </div>
+
+            <div class="footer-legal">
+                <p>Política de privacidade</p>
+                <p>Preferência de cookies</p>
+                <p>&copy; 2026, Desenvolvido por GIJ</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

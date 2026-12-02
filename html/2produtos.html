@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | Baldoino Doces</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="pagina-produtos">
+    <!-- Barra superior -->
+    <div class="topbar">Feito com amor | Encomendas disponíveis</div>
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+        <a href="index.html" class="logo-container" aria-label="Página inicial Baldoino Doces">
+            <img src="" alt="Logotipo Baldoino Doces">
+            <img src="" alt="Símbolo Baldoino Doces">
+        </a>
+
+        <button
+            type="button"
+            id="btn-menu-mobile"
+            class="btn-menu-mobile"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="site-nav-principal"
+        >
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+        </button>
+
+        <nav id="site-nav-principal" class="site-nav" aria-label="Navegação principal">
+            <ul class="menu-lista">
+                <li class="menu-item"><a href="index.html">Início</a></li>
+                <li class="menu-item"><a href="2produtos.html">Produtos</a></li>
+                <li class="menu-item"><a href="3sobre.html">Sobre</a></li>
+                <li class="menu-item"><a href="4localizacao.html">Localização</a></li>
+                <li class="menu-item"><a href="5faq.html">FAQ</a></li>
+                <li class="menu-item"><a href="6contatos.html">Contatos</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-acoes">
+            <a href="2produtos.html#carrinho-resumo" id="btn-carrinho" class="icone-acao" aria-label="Abrir carrinho">
+                <img src="" alt="Carrinho">
+                <span id="contador-carrinho" class="contador-carrinho">0</span>
+            </a>
+            <a href="7adm.html" id="btn-login" class="icone-acao" aria-label="Acesso administrativo">
+                <img src="" alt="Login">
+            </a>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <!-- Banner inicial da página de produtos -->
+        <section id="banner-produtos" class="banner-pagina faixa-dinamica">
+            <div class="banner-pagina-texto">
+                <h1>Nosso Cardápio Artesanal</h1>
+                <p class="banner-subtitulo">
+                    Doces preparados com afeto, ingredientes selecionados e aquele toque caseiro que marca momentos.
+                </p>
+            </div>
+            <figure class="banner-pagina-midia">
+                <img src="" alt="Vitrine de doces artesanais Baldoino">
+            </figure>
+        </section>
+
+        <!-- Catálogo e filtros -->
+        <section id="catalogo-produtos" class="secao-catalogo faixa-dinamica">
+            <form class="filtros-produtos" aria-label="Filtrar doces por categoria">
+                <fieldset class="filtros-fieldset">
+                    <legend class="filtros-legenda">Filtrar por categoria</legend>
+
+                    <div class="botoes-filtro">
+                        <button type="button" class="filtro-btn filtro-ativo" data-filtro="todos">Todos</button>
+                        <button type="button" class="filtro-btn" data-filtro="cones-recheados">Cones Recheados</button>
+                        <button type="button" class="filtro-btn" data-filtro="brownies">Brownies</button>
+                        <button type="button" class="filtro-btn" data-filtro="cookies">Cookies</button>
+                        <button type="button" class="filtro-btn" data-filtro="brigadeiros">Brigadeiros</button>
+                        <button type="button" class="filtro-btn" data-filtro="bolos">Bolos</button>
+                        <button type="button" class="filtro-btn" data-filtro="sazonais">Sazonais</button>
+                    </div>
+                </fieldset>
+            </form>
+
+            <ul class="lista-produtos" id="lista-produtos">
+                <li class="item-produto" data-categoria="brownies">
+                    <article class="card-produto" data-nome="Brownie Tradicional" data-preco="12.00">
+                        <figure class="card-produto-midia">
+                            <img src="" alt="Brownie Tradicional com casquinha crocante">
+                        </figure>
+                        <div class="informacoes-produto">
+                            <h3>Brownie Tradicional</h3>
+                            <p class="descricao-produto">Brownie de chocolate com casquinha delicada e miolo macio.</p>
+                            <p class="preco">R$ 12,00</p>
+                            <button type="button" class="btn-primario btn-add-carrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-produto" data-categoria="brownies">
+                    <article class="card-produto" data-nome="Brownie Duplo Chocolate" data-preco="14.00">
+                        <figure class="card-produto-midia">
+                            <img src="" alt="Brownie Duplo Chocolate">
+                        </figure>
+                        <div class="informacoes-produto">
+                            <h3>Brownie Duplo Chocolate</h3>
+                            <p class="descricao-produto">Massa intensa de cacau com gotas de chocolate ao leite e meio amargo.</p>
+                            <p class="preco">R$ 14,00</p>
+                            <button type="button" class="btn-primario btn-add-carrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-produto" data-categoria="cones-recheados">
+                    <article class="card-produto" data-nome="Cone Trufado de Brigadeiro" data-preco="13.00">
+                        <figure class="card-produto-midia">
+                            <img src="" alt="Cone Recheado de Brigadeiro">
+                        </figure>
+                        <div class="informacoes-produto">
+                            <h3>Cone Trufado de Brigadeiro</h3>
+                            <p class="descricao-produto">Casquinha crocante recheada com brigadeiro cremoso e cobertura de chocolate.</p>
+                            <p class="preco">R$ 13,00</p>
+                            <button type="button" class="btn-primario btn-add-carrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-produto" data-categoria="cookies">
+                    <article class="card-produto" data-nome="Cookie Clássico com Gotas" data-preco="11.00">
+                        <figure class="card-produto-midia">
+                            <img src="" alt="Cookie com gotas de chocolate">
+                        </figure>
+                        <div class="informacoes-produto">
+                            <h3>Cookie Clássico com Gotas</h3>
+                            <p class="descricao-produto">Bordas douradas, centro macio e generosas gotas de chocolate.</p>
+                            <p class="preco">R$ 11,00</p>
+                            <button type="button" class="btn-primario btn-add-carrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-produto" data-categoria="brigadeiros">
+                    <article class="card-produto" data-nome="Caixa com 4 Brigadeiros Gourmet" data-preco="18.00">
+                        <figure class="card-produto-midia">
+                            <img src="" alt="Caixa com 4 brigadeiros gourmet">
+                        </figure>
+                        <div class="informacoes-produto">
+                            <h3>Caixa com 4 Brigadeiros</h3>
+                            <p class="descricao-produto">Brigadeiros enrolados à mão com textura aveludada e sabor marcante.</p>
+                            <p class="preco">R$ 18,00</p>
+                            <button type="button" class="btn-primario btn-add-carrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-produto" data-categoria="bolos">
+                    <article class="card-produto" data-nome="Bolo Caseiro de Chocolate" data-preco="48.00">
+                        <figure class="card-produto-midia">
+                            <img src="" alt="Bolo Caseiro de Chocolate">
+                        </figure>
+                        <div class="informacoes-produto">
+                            <h3>Bolo Caseiro de Chocolate</h3>
+                            <p class="descricao-produto">Massa fofinha com cobertura cremosa de chocolate para compartilhar.</p>
+                            <p class="preco">R$ 48,00</p>
+                            <button type="button" class="btn-primario btn-add-carrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="item-produto" data-categoria="sazonais">
+                    <article class="card-produto" data-nome="Edição Especial da Temporada" data-preco="24.00">
+                        <figure class="card-produto-midia">
+                            <img src="" alt="Doce sazonal da Baldoino">
+                        </figure>
+                        <div class="informacoes-produto">
+                            <h3>Edição Especial da Temporada</h3>
+                            <p class="descricao-produto">Receita comemorativa disponível por tempo limitado.</p>
+                            <p class="preco">R$ 24,00</p>
+                            <button type="button" class="btn-primario btn-add-carrinho">Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+
+            <p id="mensagem-sem-produtos" class="mensagem-vazia" hidden>
+                Nenhum doce encontrado nessa categoria no momento.
+            </p>
+
+            <!-- Paginação (ativa quando o filtro "Todos" está selecionado) -->
+            <div id="paginacao-container" class="paginacao-container" hidden>
+                <nav class="paginacao-nav" aria-label="Navegação entre páginas do cardápio">
+                    <ul id="paginacao-lista" class="paginacao-lista"></ul>
+                </nav>
+                <p id="info-paginacao" class="info-paginacao" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- Personalizar bolo -->
+        <!-- Personalizar bolo -->
+        <section id="personalizar-bolo" class="secao-personalizar faixa-dinamica" aria-labelledby="titulo-personalizar">
+            <div class="personalizar-cabecalho">
+                <h2 id="titulo-personalizar">Do seu jeito! Personalize seu bolo</h2>
+                <p class="personalizar-intro">Monte seu bolo camada por camada e acompanhe a prévia ilustrativa.</p>
+
+                <button
+                    type="button"
+                    id="btn-personalizar"
+                    class="btn-secundario"
+                    aria-expanded="false"
+                    aria-controls="area-personalizacao"
+                >
+                    Personalizar bolo
+                </button>
+            </div>
+
+            <div id="area-personalizacao" class="area-personalizacao" hidden>
+                <form id="form-bolo" class="form-bolo">
+                    <!-- Palco ilustrativo estilo Purble Place -->
+                    <div class="preview-bolo">
+                        <div class="palco-bolo" aria-label="Ilustração interativa do bolo montado">
+                            <svg id="svg-bolo" viewBox="0 0 360 320" role="img" aria-label="Desenho do bolo personalizado">
+                                <!-- Prato / Boleira -->
+                                <ellipse cx="180" cy="272" rx="135" ry="20" fill="#D8D0C3" />
+                                <rect x="155" y="272" width="50" height="22" rx="6" fill="#C4B9A8" />
+                                <ellipse cx="180" cy="296" rx="72" ry="10" fill="#B5A996" />
+
+                                <!-- Grupo dinâmico onde o JS empilha discos, recheios e decoração -->
+                                <g id="camadas-bolo"></g>
+                            </svg>
+                        </div>
+
+                        <p class="preview-legenda">Ilustração interativa — imagem meramente ilustrativa</p>
+                        <div id="resumo-bolo-live" class="resumo-bolo-live">
+                            <strong>Resumo atual:</strong> Escolha as opções ao lado para montar seu bolo.
+                        </div>
+                    </div>
+
+                    <!-- Caixa de formulário customizada -->
+                    <div class="campos-bolo">
+                        <!-- 1. Formato com símbolos -->
+                        <fieldset class="grupo-campo">
+                            <legend>1. Formato do bolo</legend>
+                            <div class="opcoes-formato" role="radiogroup" aria-label="Formato do bolo">
+                                <label class="card-opcao-formato">
+                                    <input type="radio" name="formato" value="Redondo" checked>
+                                    <span class="simbolo-formato forma-redondo" aria-hidden="true"></span>
+                                    <span>Redondo</span>
+                                </label>
+
+                                <label class="card-opcao-formato">
+                                    <input type="radio" name="formato" value="Quadrado">
+                                    <span class="simbolo-formato forma-quadrado" aria-hidden="true"></span>
+                                    <span>Quadrado</span>
+                                </label>
+
+                                <label class="card-opcao-formato">
+                                    <input type="radio" name="formato" value="Retangular">
+                                    <span class="simbolo-formato forma-retangular" aria-hidden="true"></span>
+                                    <span>Retangular</span>
+                                </label>
+
+                                <label class="card-opcao-formato">
+                                    <input type="radio" name="formato" value="Outro">
+                                    <span class="simbolo-formato forma-outro" aria-hidden="true">✦</span>
+                                    <span>Outro</span>
+                                </label>
+                            </div>
+
+                            <div id="box-formato-outro" class="campo-extra-outro" hidden>
+                                <label for="formato-outro">Qual formato você gostaria?</label>
+                                <input type="text" id="formato-outro" name="formato_outro" placeholder="Ex: Coração, dois andares, número...">
+                            </div>
+                        </fieldset>
+
+                        <!-- 2. Peso (incremento de 500g em 500g, mínimo 1kg) -->
+                        <fieldset class="grupo-campo">
+                            <legend>2. Tamanho / Peso aproximado</legend>
+                            <div class="controle-peso">
+                                <button type="button" id="btn-diminuir-peso" class="btn-stepper" aria-label="Diminuir 500g">−</button>
+                                <output id="visor-peso" for="peso">1,0 kg</output>
+                                <button type="button" id="btn-aumentar-peso" class="btn-stepper" aria-label="Aumentar 500g">+</button>
+                                <input type="hidden" id="peso" name="peso" value="1.0">
+                            </div>
+                            <small class="dica-campo">Mínimo de 1,0 kg (alteração de 500g em 500g)</small>
+                        </fieldset>
+
+                        <!-- 3. Massa -->
+                        <fieldset class="grupo-campo">
+                            <legend>3. Massa</legend>
+                            <label for="massa">Escolha a massa</label>
+                            <select name="massa" id="massa">
+                                <option value="">Selecione a massa</option>
+                                <option value="Chocolate">Chocolate</option>
+                                <option value="Baunilha">Baunilha</option>
+                                <option value="Red Velvet">Red Velvet</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+
+                            <div id="box-massa-outro" class="campo-extra-outro" hidden>
+                                <label for="massa-outro">Qual sabor de massa você deseja?</label>
+                                <input type="text" id="massa-outro" name="massa_outro" placeholder="Digite o sabor da massa...">
+                            </div>
+                        </fieldset>
+
+                        <!-- 4. Recheios -->
+                        <fieldset class="grupo-campo">
+                            <legend>4. Recheios</legend>
+
+                            <label for="recheio1">Primeiro Recheio</label>
+                            <select name="recheio1" id="recheio1">
+                                <option value="">Selecione o 1º recheio</option>
+                                <option value="Brigadeiro">Brigadeiro</option>
+                                <option value="Ninho">Ninho</option>
+                                <option value="Morango">Morango</option>
+                                <option value="Doce de Leite">Doce de Leite</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+
+                            <div id="box-recheio1-outro" class="campo-extra-outro" hidden>
+                                <label for="recheio1-outro">Qual o 1º recheio desejado?</label>
+                                <input type="text" id="recheio1-outro" name="recheio1_outro" placeholder="Digite o primeiro recheio...">
+                            </div>
+
+                            <label for="recheio2">Segundo Recheio</label>
+                            <select name="recheio2" id="recheio2">
+                                <option value="">Selecione o 2º recheio</option>
+                                <option value="Brigadeiro">Brigadeiro</option>
+                                <option value="Ninho">Ninho</option>
+                                <option value="Morango">Morango</option>
+                                <option value="Doce de Leite">Doce de Leite</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+
+                            <div id="box-recheio2-outro" class="campo-extra-outro" hidden>
+                                <label for="recheio2-outro">Qual o 2º recheio desejado?</label>
+                                <input type="text" id="recheio2-outro" name="recheio2_outro" placeholder="Digite o segundo recheio...">
+                            </div>
+                        </fieldset>
+
+                        <!-- 5. Estilo de Decoração -->
+                        <fieldset class="grupo-campo">
+                            <legend>5. Estilo de decoração</legend>
+                            <label for="estilo-decoracao">Escolha um estilo visual para a prévia</label>
+                            <select name="estilo_decoracao" id="estilo-decoracao">
+                                <option value="sem-cobertura">Simples / Sem decoração ainda</option>
+                                <option value="vintage">Vintage com lacinhos e pitangas</option>
+                                <option value="topo">Com topo de bolo e plaquinhas</option>
+                                <option value="naked">Naked Cake com frutas frescas</option>
+                                <option value="ganache">Cobertura cremosa com granulados</option>
+                            </select>
+
+                            <label for="decoracao">Detalhes da sua decoração:</label>
+                            <textarea
+                                name="decoracao"
+                                id="decoracao"
+                                rows="3"
+                                placeholder="Descreva cores, tema, frases nas plaquinhas..."
+                            ></textarea>
+                        </fieldset>
+
+                        <!-- 6. Observações -->
+                        <div class="grupo-campo">
+                            <label for="observacoes">Outras observações</label>
+                            <textarea
+                                name="observacoes"
+                                id="observacoes"
+                                rows="2"
+                                placeholder="Escreva aqui outros detalhes ou restrições..."
+                            ></textarea>
+                        </div>
+
+                        <p class="aviso-consulta">Valor sob consulta, de acordo com a personalização</p>
+                        <button type="submit" class="btn-primario">Enviar pelo WhatsApp</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Resumo do Pedido / Carrinho -->
+    <div id="modal-carrinho" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="titulo-carrinho" hidden>
+        <div class="modal-card carrinho-modal-card">
+            <button type="button" class="modal-fechar" id="fechar-carrinho" aria-label="Fechar carrinho">&times;</button>
+            <h2 id="titulo-carrinho">Seu Pedido</h2>
+
+            <div id="lista-itens-carrinho" class="lista-itens-carrinho"></div>
+
+            <div class="campo-form carrinho-obs">
+                <label for="obs-carrinho">Observações do pedido</label>
+                <textarea
+                    id="obs-carrinho"
+                    rows="2"
+                    placeholder="Ex: sem açúcar extra, entrega no período da tarde..."
+                ></textarea>
+            </div>
+
+            <div class="rodape-carrinho">
+                <p class="total-carrinho">Total: <strong id="total-carrinho">R$ 0,00</strong></p>
+                <button type="button" id="btn-enviar-whatsapp-carrinho" class="btn-primario">
+                    Enviar pedido pelo WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="footer-logo">
+            <figure>
+                <img src="" alt="Logotipo Baldoino Doces">
+                <img src="" alt="Símbolo Baldoino Doces">
+            </figure>
+            <p>Baldoino Doces | Desde 2023</p>
+        </div>
+
+        <div class="footer-conteudo">
+            <div class="footer-colunas">
+                <nav class="navegacao" aria-label="Links do rodapé">
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="2produtos.html">Produtos</a></li>
+                        <li><a href="3sobre.html">Sobre</a></li>
+                        <li><a href="4localizacao.html">Localização</a></li>
+                        <li><a href="5faq.html">FAQ</a></li>
+                        <li><a href="6contatos.html">Contatos</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-sociais">
+                    <button type="button" id="btn-wpp" aria-label="WhatsApp">
+                        <img src="" alt="WhatsApp">
+                    </button>
+                    <button type="button" id="btn-insta" aria-label="Instagram">
+                        <img src="" alt="Instagram">
+                    </button>
+                    <button type="button" id="btn-ttk" aria-label="TikTok">
+                        <img src="" alt="TikTok">
+                    </button>
+                </div>
+
+                <figure class="footer-slogan">
+                    <img src="" alt="O sabor dos melhores momentos">
+                </figure>
+            </div>
+
+            <div class="footer-legal">
+                <p>Política de privacidade</p>
+                <p>Preferência de cookies</p>
+                <p>&copy; 2026, Desenvolvido por GIJ</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

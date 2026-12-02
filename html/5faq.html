@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | Baldoino Doces</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="pagina-faq">
+    <!-- Barra superior -->
+    <div class="topbar">Feito com amor | Encomendas disponíveis</div>
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+        <a href="index.html" class="logo-container" aria-label="Página inicial Baldoino Doces">
+            <img src="" alt="Logotipo Baldoino Doces">
+            <img src="" alt="Símbolo Baldoino Doces">
+        </a>
+
+        <button
+            type="button"
+            id="btn-menu-mobile"
+            class="btn-menu-mobile"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="site-nav-principal"
+        >
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+            <span class="hamburguer-linha" aria-hidden="true"></span>
+        </button>
+
+        <nav id="site-nav-principal" class="site-nav" aria-label="Navegação principal">
+            <ul class="menu-lista">
+                <li class="menu-item"><a href="index.html">Início</a></li>
+                <li class="menu-item"><a href="2produtos.html">Produtos</a></li>
+                <li class="menu-item"><a href="3sobre.html">Sobre</a></li>
+                <li class="menu-item"><a href="4localizacao.html">Localização</a></li>
+                <li class="menu-item"><a href="5faq.html">FAQ</a></li>
+                <li class="menu-item"><a href="6contatos.html">Contatos</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-acoes">
+            <a href="2produtos.html#carrinho-resumo" id="btn-carrinho" class="icone-acao" aria-label="Abrir carrinho">
+                <img src="" alt="Carrinho">
+                <span id="contador-carrinho" class="contador-carrinho">0</span>
+            </a>
+            <a href="7adm.html" id="btn-login" class="icone-acao" aria-label="Acesso administrativo">
+                <img src="" alt="Login">
+            </a>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <!-- Banner inicial -->
+        <section id="banner-faq" class="banner-faq faixa-dinamica">
+            <div class="banner-faq-texto">
+                <h1>Perguntas Frequentes</h1>
+                <p class="banner-subtitulo">
+                    Tire suas dúvidas sobre encomendas, prazos, pagamentos, entregas e nossos doces artesanais.
+                </p>
+            </div>
+            <figure class="banner-faq-midia">
+                <img src="" alt="Doces artesanais da Baldoino Doces">
+            </figure>
+        </section>
+
+        <!-- FAQ -->
+        <section id="filtro-faq" class="secao-faq faixa-dinamica" aria-label="Perguntas e respostas">
+            <!-- Filtro por categoria -->
+            <form class="filtros-faq" aria-label="Filtrar dúvidas por tema">
+                <fieldset class="filtros-fieldset">
+                    <legend class="filtros-legenda">Escolha um tema</legend>
+
+                    <div class="botoes-filtro-faq">
+                        <button type="button" class="filtro-faq-btn filtro-ativo" data-categoria="geral">
+                            <img src="" alt="" aria-hidden="true">
+                            <span>Geral</span>
+                        </button>
+
+                        <button type="button" class="filtro-faq-btn" data-categoria="encomendas">
+                            <img src="" alt="" aria-hidden="true">
+                            <span>Encomendas</span>
+                        </button>
+
+                        <button type="button" class="filtro-faq-btn" data-categoria="pagamentos">
+                            <img src="" alt="" aria-hidden="true">
+                            <span>Pagamentos</span>
+                        </button>
+
+                        <button type="button" class="filtro-faq-btn" data-categoria="entregas">
+                            <img src="" alt="" aria-hidden="true">
+                            <span>Entregas</span>
+                        </button>
+
+                        <button type="button" class="filtro-faq-btn" data-categoria="produtos">
+                            <img src="" alt="" aria-hidden="true">
+                            <span>Produtos</span>
+                        </button>
+
+                        <button type="button" class="filtro-faq-btn" data-categoria="avaliacoes">
+                            <img src="" alt="" aria-hidden="true">
+                            <span>Avaliações</span>
+                        </button>
+                    </div>
+                </fieldset>
+            </form>
+
+            <!-- Cards de perguntas expansíveis -->
+            <div class="perguntas">
+                <figure class="faq-ilustracao">
+                    <img src="" alt="Ilustração de confeitaria Baldoino">
+                </figure>
+
+                <ul class="cards-perguntas" id="lista-perguntas">
+                    <li class="pergunta" data-categoria="geral">
+                        <button type="button" class="pergunta-cabecalho" aria-expanded="false">
+                            <span class="pergunta-texto">Como funciona o atendimento da Baldoino Doces?</span>
+                            <span class="icone-mais" aria-hidden="true">+</span>
+                        </button>
+                        <div class="resposta-pergunta" hidden>
+                            <p>Trabalhamos com produção artesanal sob encomenda e lotes selecionados. Você pode montar seu pedido pelo site ou falar diretamente conosco pelo WhatsApp.</p>
+                        </div>
+                    </li>
+
+                    <li class="pergunta" data-categoria="encomendas">
+                        <button type="button" class="pergunta-cabecalho" aria-expanded="false">
+                            <span class="pergunta-texto">Com quantos dias de antecedência devo fazer minha encomenda?</span>
+                            <span class="icone-mais" aria-hidden="true">+</span>
+                        </button>
+                        <div class="resposta-pergunta" hidden>
+                            <p>Para doces do dia a dia, recomendamos alguns dias de antecedência conforme disponibilidade da agenda; para bolos personalizados e eventos, o ideal é reservar com mais tempo.</p>
+                        </div>
+                    </li>
+
+                    <li class="pergunta" data-categoria="pagamentos">
+                        <button type="button" class="pergunta-cabecalho" aria-expanded="false">
+                            <span class="pergunta-texto">Quais formas de pagamento são aceitas?</span>
+                            <span class="icone-mais" aria-hidden="true">+</span>
+                        </button>
+                        <div class="resposta-pergunta" hidden>
+                            <p>As condições e meios de pagamento são combinados no fechamento do pedido, com confirmação de reserva mediante sinal quando aplicável.</p>
+                        </div>
+                    </li>
+
+                    <li class="pergunta" data-categoria="entregas">
+                        <button type="button" class="pergunta-cabecalho" aria-expanded="false">
+                            <span class="pergunta-texto">Vocês realizam entregas ou apenas retirada?</span>
+                            <span class="icone-mais" aria-hidden="true">+</span>
+                        </button>
+                        <div class="resposta-pergunta" hidden>
+                            <p>Oferecemos entrega em regiões atendidas de São Paulo/SP e retirada agendada no endereço combinado. Confira os detalhes na página de Localização.</p>
+                        </div>
+                    </li>
+
+                    <li class="pergunta" data-categoria="produtos">
+                        <button type="button" class="pergunta-cabecalho" aria-expanded="false">
+                            <span class="pergunta-texto">Posso personalizar sabor, tamanho ou decoração do meu bolo?</span>
+                            <span class="icone-mais" aria-hidden="true">+</span>
+                        </button>
+                        <div class="resposta-pergunta" hidden>
+                            <p>Sim! Na página de Produtos você encontra a opção de personalizar formato, tamanho, massa, recheios e detalhes de decoração para orçamento.</p>
+                        </div>
+                    </li>
+
+                    <li class="pergunta" data-categoria="produtos">
+                        <button type="button" class="pergunta-cabecalho" aria-expanded="false">
+                            <span class="pergunta-texto">Qual a validade e como devo armazenar os doces?</span>
+                            <span class="icone-mais" aria-hidden="true">+</span>
+                        </button>
+                        <div class="resposta-pergunta" hidden>
+                            <p>Cada doce acompanha orientações de conservação para manter a textura e o frescor ideais até a hora de servir.</p>
+                        </div>
+                    </li>
+
+                    <li class="pergunta" data-categoria="avaliacoes">
+                        <button type="button" class="pergunta-cabecalho" aria-expanded="false">
+                            <span class="pergunta-texto">Como posso deixar um feedback ou avaliação sobre minha experiência?</span>
+                            <span class="icone-mais" aria-hidden="true">+</span>
+                        </button>
+                        <div class="resposta-pergunta" hidden>
+                            <p>Adoramos receber seu retorno! Você pode enviar sua mensagem pela página de Contatos, WhatsApp ou marcar a @baldoinodoces nas redes sociais.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Ficou alguma dúvida? -->
+        <section id="duvidas" class="secao-duvidas faixa-dinamica">
+            <div class="texto-duvidas">
+                <h2>Ficou com alguma dúvida?</h2>
+                <p>Fale com a gente! Será um prazer te ajudar.</p>
+                <div class="botoes-duvidas">
+                    <a
+                        href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20Baldoino%20Doces!%20Tenho%20uma%20d%C3%BAvida."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="whatsapp"
+                        class="btn-primario"
+                    >
+                        Chamar no WhatsApp
+                    </a>
+                    <a
+                        href="https://instagram.com/baldoinodoces"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="instagram"
+                        class="btn-secundario"
+                    >
+                        Nos siga no Instagram
+                    </a>
+                </div>
+            </div>
+            <figure class="duvidas-midia">
+                <img src="" alt="Atendimento Baldoino Doces">
+            </figure>
+        </section>
+    </main>
+
+    <!-- Resumo do Pedido / Carrinho -->
+    <div id="modal-carrinho" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="titulo-carrinho" hidden>
+        <div class="modal-card carrinho-modal-card">
+            <button type="button" class="modal-fechar" id="fechar-carrinho" aria-label="Fechar carrinho">&times;</button>
+            <h2 id="titulo-carrinho">Seu Pedido</h2>
+
+            <div id="lista-itens-carrinho" class="lista-itens-carrinho"></div>
+
+            <div class="campo-form carrinho-obs">
+                <label for="obs-carrinho">Observações do pedido</label>
+                <textarea
+                    id="obs-carrinho"
+                    rows="2"
+                    placeholder="Ex: sem açúcar extra, entrega no período da tarde..."
+                ></textarea>
+            </div>
+
+            <div class="rodape-carrinho">
+                <p class="total-carrinho">Total: <strong id="total-carrinho">R$ 0,00</strong></p>
+                <button type="button" id="btn-enviar-whatsapp-carrinho" class="btn-primario">
+                    Enviar pedido pelo WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="footer-logo">
+            <figure>
+                <img src="" alt="Logotipo Baldoino Doces">
+                <img src="" alt="Símbolo Baldoino Doces">
+            </figure>
+            <p>Baldoino Doces | Desde 2023</p>
+        </div>
+
+        <div class="footer-conteudo">
+            <div class="footer-colunas">
+                <nav class="navegacao" aria-label="Links do rodapé">
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="2produtos.html">Produtos</a></li>
+                        <li><a href="3sobre.html">Sobre</a></li>
+                        <li><a href="4localizacao.html">Localização</a></li>
+                        <li><a href="5faq.html">FAQ</a></li>
+                        <li><a href="6contatos.html">Contatos</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-sociais">
+                    <button type="button" id="btn-wpp" aria-label="WhatsApp">
+                        <img src="" alt="WhatsApp">
+                    </button>
+                    <button type="button" id="btn-insta" aria-label="Instagram">
+                        <img src="" alt="Instagram">
+                    </button>
+                    <button type="button" id="btn-ttk" aria-label="TikTok">
+                        <img src="" alt="TikTok">
+                    </button>
+                </div>
+
+                <figure class="footer-slogan">
+                    <img src="" alt="O sabor dos melhores momentos">
+                </figure>
+            </div>
+
+            <div class="footer-legal">
+                <p>Política de privacidade</p>
+                <p>Preferência de cookies</p>
+                <p>&copy; 2026, Desenvolvido por GIJ</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
