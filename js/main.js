@@ -25,6 +25,8 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    
+
     if (formNewsletter && popupNewsletter) {
         formNewsletter.addEventListener("submit", (e) => {
             e.preventDefault();
