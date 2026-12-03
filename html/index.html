@@ -23,7 +23,7 @@
     <div id="popup-newsletter" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="titulo-newsletter" hidden>
         <div class="modal-card">
             <button type="button" class="modal-fechar" id="fechar-newsletter" aria-label="Fechar janela">&times;</button>
-            <h2 id="titulo-newsletter">Receba 5% de desconto na 1° compra</h2>
+            <h2 id="titulo-newsletter">Receba 10% de desconto na sua primeira compra</h2>
             <form id="form-newsletter">
                 <label for="news-nome">Nome</label>
                 <input type="text" id="news-nome" name="nome" required>
@@ -55,8 +55,8 @@
     <!-- Cabeçalho -->
     <header class="site-header">
         <a href="index.html" class="logo-container" aria-label="Página inicial Baldoino Doces">
-            <img src="" alt="Logotipo Baldoino Doces">
-            <img src="" alt="Símbolo Baldoino Doces">
+            <img src="../images/SimboloVerde.png" alt="Símbolo Baldoino Doces" class="logo-simbolo">
+            <img src="../images/LogoVerde.png" alt="Logotipo Baldoino Doces" class="logo-marca">
         </a>
 
         <button
@@ -85,13 +85,14 @@
 
         <div class="header-acoes">
             <a href="2produtos.html#carrinho-resumo" id="btn-carrinho" class="icone-acao" aria-label="Abrir carrinho">
-                <img src="" alt="Carrinho">
+                <img src="../images/carrinho-de-compras.png" alt="Carrinho">
                 <span id="contador-carrinho" class="contador-carrinho">0</span>
             </a>
             <a href="7adm.html" id="btn-login" class="icone-acao" aria-label="Acesso administrativo">
-                <img src="" alt="Login">
+                <img src="../images/login.png" alt="Login">
             </a>
         </div>
+
     </header>
 
     <main id="conteudo-principal">
@@ -363,9 +364,13 @@
     <!-- Rodapé -->
     <footer class="site-footer">
         <div class="footer-logo">
-            <img src="" alt="Logotipo Baldoino Doces">
+            <figure>
+                <img src="../images/SimboloBranco.png" alt="Símbolo Baldoino Doces" class="footer-simbolo">
+                <img src="../images/LogoBranco.png" alt="Logotipo Baldoino Doces" class="footer-marca">
+            </figure>
             <p>Baldoino Doces | Desde 2023</p>
         </div>
+
 
         <div class="footer-conteudo">
             <div class="footer-colunas">
@@ -379,9 +384,15 @@
                 </ul>
 
                 <div class="footer-sociais">
-                    <button type="button" id="btn-wpp" aria-label="WhatsApp"><img src="" alt=""></button>
-                    <button type="button" id="btn-insta" aria-label="Instagram"><img src="" alt=""></button>
-                    <button type="button" id="btn-ttk" aria-label="TikTok"><img src="" alt=""></button>
+                    <button type="button" id="btn-wpp" aria-label="WhatsApp">
+                        <img src="../images/whatsapp.png" alt="WhatsApp">
+                    </button>
+                    <button type="button" id="btn-insta" aria-label="Instagram">
+                        <img src="../images/instagram.png" alt="Instagram">
+                    </button>
+                    <button type="button" id="btn-ttk" aria-label="TikTok">
+                        <img src="../images/tiktok.png" alt="TikTok">
+                    </button>
                 </div>
 
                 <figure class="footer-slogan">

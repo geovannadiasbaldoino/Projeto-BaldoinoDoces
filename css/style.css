@@ -293,9 +293,31 @@ a {
     border-bottom: 1px solid rgba(144, 155, 126, 0.3);
 }
 
-.logo-container img {
-    height: 54px;
+.site-header .logo-container {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    max-height: 68px;
+}
+
+.site-header .logo-container img {
     width: auto;
+    max-width: none;
+    display: block;
+    object-fit: contain;
+}
+
+/* Símbolo à esquerda: um pouco maior */
+.site-header .logo-container .logo-simbolo {
+    height: 88px;
+    max-height: 88px;
+    margin-bottom: 30px;
+}
+
+/* Logotipo à direita: um pouco menor */
+.site-header .logo-container .logo-marca {
+    height: 78px;
+    max-height: 78px;
 }
 
 .menu-lista {
@@ -602,6 +624,50 @@ a {
 .carrinho-obs[hidden],
 .total-carrinho[hidden]{
     display: none;
+}
+
+/* Container dos botões de carrinho e login */
+.icons,
+.header-acoes {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Botão circular */
+#btn-carrinho,
+#login,
+.icone-acao {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: var(--cor-verde-salvia);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.icone-acao img{
+    width: 20px;
+    height: 20px;
+}
+
+#btn-carrinho:hover,
+#login:hover,
+.icone-acao:hover {
+    transform: translateY(-2px);
+    background-color: var(--cor-mostarda);
+}
+
+/* Tamanho e encaixe do ícone dentro do botão */
+#btn-carrinho img,
+#login img,
+.icone-acao img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: block;
 }
 
 /* =========================================
@@ -1144,6 +1210,46 @@ a {
     transform: translateX(8px);
 }
 
+/*footer logo*/
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-logo figure {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+}
+
+.footer-logo img {
+    width: auto;
+    max-width: none;
+    object-fit: contain;
+    display: block;
+}
+
+/* Símbolo à esquerda */
+.footer-logo .footer-simbolo {
+    height: 84px;
+    max-height: 84px;
+}
+
+/* Logotipo à direita */
+.footer-logo .footer-marca {
+    height: 160px;
+    max-height: 160px;
+}
+
+.footer-logo p {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--cor-offwhite);
+    margin-top: -50px;
+    margin-left: 25px;
+}
+
 .site-footer {
     background-color: var(--cor-marrom);
     color: var(--cor-offwhite);
@@ -1166,6 +1272,40 @@ a {
     list-style: none;
     display: grid;
     gap: 8px;
+}
+
+.footer-sociais {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-sociais button,
+.footer-sociais a {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: none;
+    background: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    flex-shrink: 0;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.footer-sociais button:hover,
+.footer-sociais a:hover {
+    transform: translateY(-2px);
+}
+
+.footer-sociais img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
 }
 
 .footer-legal {
