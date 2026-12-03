@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form-produto">
+    <input type="text" name="nome" placeholder="Nome do doce (ex: Brigadeiro Gourmet)" required />
+    <textarea name="descricao" placeholder="Descrição do doce"></textarea>
+    <input type="number" step="0.01" name="preco" placeholder="Preço (ex: 12.50)" required />
+    <input type="file" name="foto" accept="image/*" required />
+    <button type="submit">Salvar Produto</button>
+    </form>
+
+    <script>
+    document.getElementById('form-produto').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const dados = new FormData(e.target);
+
+        const resposta = await fetch('http://localhost:3000/produtos', {
+        method: 'POST',
+        body: dados
+        });
+
+        const resultado = await resposta.json();
+        alert(resultado.mensagem || resultado.erro);
+        if (resposta.ok) e.target.reset();
+    });
+    </script>
+
+
+</body>
+</html>
